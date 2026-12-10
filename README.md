@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/harvard-resume-template?ref=github)
 
-![Harvard Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a1fa5f-7e0f-75af-8788-de0240958bcf/1796180497103.webp)
+![Harvard Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a1fa5f-7e0f-75af-8788-de0240958bcf/1796180497103.webp)
 
 [Download the sample PDF](harvard-resume-template.pdf)
 
